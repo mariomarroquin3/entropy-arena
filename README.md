@@ -17,6 +17,29 @@ Veredicto: `APTO` (calidad ≥ 85 **y** ≥ 128 bits reales), `IMITA AZAR` (pasa
 pero con < 128 bits, p. ej. Mersenne Twister, π, Lorenz, RANDU) o `FALLA TESTS`.
 **Solo un método `APTO` debe usarse para generar una seed real.**
 
+El proyecto tiene dos partes que se usan juntas pero se pueden leer por separado:
+
+1. **La arena** (`entropy_arena/`, `experiments/run_arena.py`): compara las fuentes de
+   aleatoriedad descritas arriba y produce el `leaderboard.json` / portal en `site/`.
+2. **La wallet multisig** (`entropy_arena/wallet/`, `experiments/signer_export.py` en
+   adelante): usa el veredicto de la arena para justificar la fuente de cada seed y monta
+   una wallet BIP39/32/48 multisig (P2WSH) verificada contra Bitcoin Core y Sparrow.
+
+Si es tu primera vez en el repo y solo quieres la wallet, puedes saltar directo a
+[docs/GUIA_ASSIGNMENT.md](docs/GUIA_ASSIGNMENT.md) sin correr la arena completa.
+
+### Documentación
+
+| Documento | Para qué |
+|---|---|
+| [docs/GUIA_ASSIGNMENT.md](docs/GUIA_ASSIGNMENT.md) | Paso a paso completo: nodo, Sparrow, firmantes, watch-only |
+| [docs/COMANDOS.md](docs/COMANDOS.md) | Comandos sueltos de PowerShell para el día de la demo |
+| [docs/CHEATSHEET_NODO_TAILSCALE.md](docs/CHEATSHEET_NODO_TAILSCALE.md) | Exponer tu nodo regtest al equipo por Tailscale |
+| [docs/CHECKLIST_EVIDENCIAS.md](docs/CHECKLIST_EVIDENCIAS.md) | Qué capturar y qué **no** debe verse antes de entregar |
+| [docs/DIAGRAMA_FLUJO.md](docs/DIAGRAMA_FLUJO.md) | Diagrama del flujo firmante → descriptor → wallet |
+| [docs/methodology.pdf](docs/methodology.pdf) (fuente: `methodology.tex`) | Metodología estadística, física de cada fuente y lógica del gasto multisig, con demostraciones |
+| [site/index.html](site/index.html) | Portal con los resultados de la última arena (autónomo, doble clic) |
+
 ---
 
 ## Cómo generar una seed segura (léase primero)
@@ -218,3 +241,8 @@ Léelas antes de confiar en un veredicto `APTO` para una wallet con fondos reale
     site/                        portal de resultados (build_site.py lo genera desde results/)
     docs/                        metodología, guía de assignment, diagramas, checklist
     tests/                       pytest
+
+## Licencia
+
+[MIT](LICENSE). Úsalo, modifícalo y redistribúyelo libremente, con atribución y sin
+garantía — ver el texto de la licencia para el detalle exacto.

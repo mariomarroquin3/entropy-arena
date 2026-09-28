@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6472"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1180" height="500" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="590" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#111827">Custody Map — 3-of-5 Multisig (Group 03)</text>
+  <text x="590" y="55" text-anchor="middle" font-size="12.5" fill="#6b7280">Each of the 4 members controls one independently generated key; a 5th key is a joint offline recovery signer</text>
+
+  <!-- 5 signer cards -->
+  <!-- card template: x width 210, height 156, y=76 -->
+  <g font-size="12.5">
+    <!-- Card 1: Ernesto -->
+    <g transform="translate(20,76)">
+      <rect width="210" height="156" rx="10" fill="#eef2f7" stroke="#c7d2e0" stroke-width="1.2"/>
+      <circle cx="30" cy="30" r="14" fill="#3b5bdb"/>
+      <text x="30" y="35" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">1</text>
+      <text x="52" y="27" font-weight="700" font-size="13.5" fill="#111827">Ernesto</text>
+      <text x="52" y="42" fill="#4b5563" font-size="11.5">Signer 1 of 5</text>
+      <rect x="14" y="56" width="182" height="1" fill="#c7d2e0"/>
+      <text x="14" y="76" font-weight="600" fill="#1f2937">Coldcard MK5</text>
+      <text x="14" y="91" fill="#4b5563">(simulator) — hardware</text>
+      <text x="14" y="112" fill="#4b5563">Seed held only in the</text>
+      <text x="14" y="126" fill="#4b5563">Coldcard session.</text>
+    </g>
+
+    <!-- Card 2: Mario -->
+    <g transform="translate(250,76)">
+      <rect width="210" height="156" rx="10" fill="#eef2f7" stroke="#c7d2e0" stroke-width="1.2"/>
+      <circle cx="30" cy="30" r="14" fill="#0b8f6b"/>
+      <text x="30" y="35" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">2</text>
+      <text x="52" y="27" font-weight="700" font-size="13.5" fill="#111827">Mario</text>
+      <text x="52" y="42" fill="#4b5563" font-size="11.5">Signer 2 of 5</text>
+      <rect x="14" y="56" width="182" height="1" fill="#c7d2e0"/>
+      <text x="14" y="76" font-weight="600" fill="#1f2937">Sparrow hot wallet</text>
+      <text x="14" y="91" fill="#4b5563">software keystore</text>
+      <text x="14" y="112" fill="#4b5563">BIP39 seed in Mario's</text>
+      <text x="14" y="126" fill="#4b5563">local Sparrow file.</text>
+    </g>
+
+    <!-- Card 3: Nohemy -->
+    <g transform="translate(480,76)">
+      <rect width="210" height="156" rx="10" fill="#eef2f7" stroke="#c7d2e0" stroke-width="1.2"/>
+      <circle cx="30" cy="30" r="14" fill="#0b8f6b"/>
+      <text x="30" y="35" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">3</text>
+      <text x="52" y="27" font-weight="700" font-size="13.5" fill="#111827">Nohemy</text>
+      <text x="52" y="42" fill="#4b5563" font-size="11.5">Signer 3 of 5</text>
+      <rect x="14" y="56" width="182" height="1" fill="#c7d2e0"/>
+      <text x="14" y="76" font-weight="600" fill="#1f2937">Sparrow hot wallet</text>
+      <text x="14" y="91" fill="#4b5563">software keystore</text>
+      <text x="14" y="112" fill="#4b5563">BIP39 seed in Nohemy's</text>
+      <text x="14" y="126" fill="#4b5563">local Sparrow file.</text>
+    </g>
+
+    <!-- Card 4: Gabriela -->
+    <g transform="translate(710,76)">
+      <rect width="210" height="156" rx="10" fill="#eef2f7" stroke="#c7d2e0" stroke-width="1.2"/>
+      <circle cx="30" cy="30" r="14" fill="#0b8f6b"/>
+      <text x="30" y="35" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">4</text>
+      <text x="52" y="27" font-weight="700" font-size="13.5" fill="#111827">Gabriela</text>
+      <text x="52" y="42" fill="#4b5563" font-size="11.5">Signer 4 of 5</text>
+      <rect x="14" y="56" width="182" height="1" fill="#c7d2e0"/>
+      <text x="14" y="76" font-weight="600" fill="#1f2937">Sparrow hot wallet</text>
+      <text x="14" y="91" fill="#4b5563">software keystore</text>
+      <text x="14" y="112" fill="#4b5563">BIP39 seed in Gabriela's</text>
+      <text x="14" y="126" fill="#4b5563">local Sparrow file.</text>
+    </g>
+
+    <!-- Card 5: Recovery -->
+    <g transform="translate(940,76)">
+      <rect width="210" height="156" rx="10" fill="#f4eefb" stroke="#d3bdf0" stroke-width="1.2"/>
+      <circle cx="30" cy="30" r="14" fill="#7c3aed"/>
+      <text x="30" y="35" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">5</text>
+      <text x="52" y="27" font-weight="700" font-size="13.5" fill="#111827">Recovery</text>
+      <text x="52" y="42" fill="#4b5563" font-size="11.5">Signer 5 of 5 (joint)</text>
+      <rect x="14" y="56" width="182" height="1" fill="#d3bdf0"/>
+      <text x="14" y="76" font-weight="600" fill="#1f2937">Sparrow, offline</text>
+      <text x="14" y="91" fill="#4b5563">not used to sign routinely</text>
+      <text x="14" y="112" fill="#4b5563">4 identical paper copies,</text>
+      <text x="14" y="126" fill="#4b5563">one held by each member.</text>
+    </g>
+  </g>
+
+  <!-- connector lines from each card down to policy box -->
+  <g stroke="#5b6472" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
+    <path d="M125,232 L125,260 Q125,290 300,290 L560,290"/>
+    <path d="M355,232 L355,260 Q355,280 500,280 L560,280"/>
+    <path d="M585,232 L585,260 L585,268"/>
+    <path d="M815,232 L815,260 Q815,280 670,280 L620,280"/>
+    <path d="M1045,232 L1045,260 Q1045,290 870,290 L610,290"/>
+  </g>
+
+  <!-- Policy box -->
+  <g transform="translate(340,290)">
+    <rect width="500" height="80" rx="10" fill="#1e293b"/>
+    <text x="250" y="30" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="700">wsh(sortedmulti(3, K1 … K5))</text>
+    <text x="250" y="50" text-anchor="middle" fill="#cbd5e1" font-size="12">Native SegWit P2WSH — ANY 3 of 5 valid signatures required to spend</text>
+    <text x="250" y="68" text-anchor="middle" fill="#93c5fd" font-size="11">Sorted (BIP67): identical addresses regardless of key entry order</text>
+  </g>
+
+  <!-- Loss/compromise outcomes -->
+  <g transform="translate(60,410)" font-size="12.5">
+    <rect width="1060" height="86" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="26" cy="24" r="7" fill="#0ca30c"/>
+    <text x="42" y="29" fill="#065f22" font-weight="600">Lose up to 2 of 5 keys →</text>
+    <text x="240" y="29" fill="#1f2937">funds remain fully spendable (any 3 of the remaining keys sign).</text>
+
+    <circle cx="26" cy="50" r="7" fill="#d03b3b"/>
+    <text x="42" y="55" fill="#8a1f1f" font-weight="600">Lose 3 or more of 5 keys →</text>
+    <text x="255" y="55" fill="#1f2937">funds are permanently unrecoverable — no backdoor exists.</text>
+
+    <circle cx="26" cy="76" r="7" fill="#c9902a"/>
+    <text x="42" y="81" fill="#7a5300" font-weight="600">One key compromised (not lost) →</text>
+    <text x="300" y="81" fill="#1f2937">alone insufficient to spend; burn that signer and rotate to a new wallet.</text>
+  </g>
+</svg>
