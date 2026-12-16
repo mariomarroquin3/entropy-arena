@@ -113,6 +113,8 @@ sea perfecta.
     pip install -r requirements.txt
     pytest            # ~53 tests, incluye vectores oficiales BIP32/BIP39/BIP173/NIST
 
+> **Claves de prueba públicas.** Los tests incluyen la `xprv9s21ZrQH143K3QTD…` del vector 1 de BIP32 (`tests/test_wallet.py`, semilla de bytes 0 a 15) y la frase `abandon … about` del vector BIP39. Ambas están publicadas en los propios estándares, se usan solo para verificar la implementación y no controlan fondos. En este repositorio no hay claves ni frases semilla reales.
+
 ## Uso
 
     # Arena (100 muestras x 100 kbit por método; ~10-15 min por Regla 30 y jitter)
